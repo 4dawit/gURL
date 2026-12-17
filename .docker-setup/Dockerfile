@@ -1,4 +1,4 @@
-FROM dawitalemu4/gurl:latest
+FROM 4dawit/gurl:latest
 
 COPY .env .
 

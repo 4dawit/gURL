@@ -2,7 +2,7 @@ ARG RUST_VERSION=1.88
 
 # for you
 
-# FROM dawitalemu4/gurl:latest
+# FROM 4dawit/gurl:latest
 
 # COPY .env .
 
@@ -36,7 +36,7 @@ ARG RUST_VERSION=1.88
 # COPY --from=builder /app/init.sql /init.sql
 # COPY --from=builder /app/public /public
 
-# docker buildx build --platform linux/amd64,linux/arm64,linux/arm/v7 -t dawitalemu4/gurl:latest --push .
+# docker buildx build --platform linux/amd64,linux/arm64,linux/arm/v7 -t 4dawit/gurl:latest --push .
 
 
 
